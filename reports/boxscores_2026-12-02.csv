@@ -101,6 +101,19 @@ date,player,team,played,reason,min,pts,reb,ast,stl,blk,3pm,to,fgm,fga,ftm,fta
 2026-12-02,Larry Nance Jr.,IND,True,,8.0,6,3,0,0,0,1,1,2,3,1,1
 2026-12-02,Jarace Walker,IND,False,COACH'S DECISION,0.0,0,0,0,0,0,0,0,0,0,0,0
 2026-12-02,Kobe Brown,IND,False,COACH'S DECISION,0.0,0,0,0,0,0,0,0,0,0,0,0
+2026-12-02,Derrick Jones Jr.,LAC,True,,33.0,27,7,0,1,1,4,1,9,12,5,5
+2026-12-02,Kobe Sanders,LAC,True,,30.0,7,5,2,2,1,1,0,2,8,2,2
+2026-12-02,Brook Lopez,LAC,True,,29.0,26,11,2,2,1,4,2,8,16,6,6
+2026-12-02,Keaton Wagler,LAC,True,,29.0,29,3,4,0,0,4,2,8,17,9,9
+2026-12-02,Max Strus,LAC,True,,28.0,3,5,3,1,0,1,3,1,8,0,0
+2026-12-02,Kris Dunn,LAC,True,,28.0,5,2,4,2,0,0,3,2,4,1,2
+2026-12-02,Darius Garland,LAC,True,,20.0,8,3,8,0,0,1,0,2,9,3,3
+2026-12-02,Baba Miller,LAC,True,,18.0,4,6,2,1,1,1,3,1,2,1,2
+2026-12-02,Isaiah Jackson,LAC,True,,14.0,11,5,2,0,2,0,0,5,7,1,1
+2026-12-02,Gradey Dick,LAC,True,,11.0,2,2,1,1,0,0,1,1,3,0,0
+2026-12-02,Nick Martinelli,LAC,False,COACH'S DECISION,0.0,0,0,0,0,0,0,0,0,0,0,0
+2026-12-02,Jalen Pickett,LAC,False,COACH'S DECISION,0.0,0,0,0,0,0,0,0,0,0,0,0
+2026-12-02,Cam Christie,LAC,False,COACH'S DECISION,0.0,0,0,0,0,0,0,0,0,0,0,0
 2026-12-02,Luka Doncic,LAL,True,,38.0,45,12,11,5,1,7,7,13,25,12,15
 2026-12-02,Austin Reaves,LAL,True,,38.0,19,4,4,0,0,2,1,7,19,3,4
 2026-12-02,Walker Kessler,LAL,True,,32.0,11,10,0,2,2,0,2,5,9,1,3
@@ -143,6 +156,18 @@ date,player,team,played,reason,min,pts,reb,ast,stl,blk,3pm,to,fgm,fga,ftm,fta
 2026-12-02,Jericho Sims,MIL,False,COACH'S DECISION,0.0,0,0,0,0,0,0,0,0,0,0,0
 2026-12-02,Caris LeVert,MIL,False,COACH'S DECISION,0.0,0,0,0,0,0,0,0,0,0,0,0
 2026-12-02,Gary Trent Jr.,MIL,False,COACH'S DECISION,0.0,0,0,0,0,0,0,0,0,0,0,0
+2026-12-02,Joan Beringer,MIN,True,,40.0,21,12,4,1,2,0,0,7,10,7,7
+2026-12-02,Jaden McDaniels,MIN,True,,37.0,11,12,7,2,0,1,6,5,12,0,0
+2026-12-02,Jonathan Kuminga,MIN,True,,34.0,16,9,4,0,0,2,2,6,16,2,2
+2026-12-02,Terrence Shannon Jr.,MIN,True,,30.0,21,2,1,0,0,3,1,6,7,6,9
+2026-12-02,Ayo Dosunmu,MIN,True,,29.0,10,2,2,2,0,0,1,4,13,2,3
+2026-12-02,Bones Hyland,MIN,True,,25.0,32,2,3,1,0,8,1,11,17,2,2
+2026-12-02,Trey Lyles,MIN,True,,20.0,5,3,0,0,0,1,0,1,8,2,4
+2026-12-02,Zyon Pullin,MIN,True,,16.0,8,2,3,0,0,0,2,2,5,4,4
+2026-12-02,Cody Williams,MIN,True,,9.0,0,2,0,0,2,0,0,0,1,0,0
+2026-12-02,Johni Broome,MIN,False,COACH'S DECISION,0.0,0,0,0,0,0,0,0,0,0,0,0
+2026-12-02,Isaiah Evans,MIN,False,COACH'S DECISION,0.0,0,0,0,0,0,0,0,0,0,0,0
+2026-12-02,Rudy Gobert,MIN,False,SORE RIGHT FOOT,0.0,0,0,0,0,0,0,0,0,0,0,0
 2026-12-02,Zion Williamson,NO,True,,35.0,18,5,5,1,5,0,1,8,12,2,6
 2026-12-02,Trey Murphy III,NO,True,,35.0,21,6,3,1,0,3,5,6,17,6,8
 2026-12-02,Jeremiah Fears,NO,True,,34.0,20,7,10,2,1,0,2,8,21,4,4
