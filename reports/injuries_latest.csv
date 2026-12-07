@@ -1,67 +1,40 @@
 report_time_et,game_date,game_time,matchup,team,player,player_raw,status,reason
-2026-12-06 10:45,12/06/2026,03:30 (ET),PHX@HOU,Phoenix Suns,Dejounte Murray,"Murray, Dejounte",Questionable,Return to Competition Reconditioning
-2026-12-06 10:45,12/06/2026,03:30 (ET),PHX@HOU,Phoenix Suns,Mark Williams,"Williams, Mark",Out,Injury/Illness - Left Shoulder Surgery
-2026-12-06 10:45,12/06/2026,03:30 (ET),PHX@HOU,Houston Rockets,Quadir Copeland,"Copeland, Quadir",Out,G League - Two-Way
-2026-12-06 10:45,12/06/2026,03:30 (ET),PHX@HOU,Houston Rockets,Isaiah Crawford,"Crawford, Isaiah",Questionable,Injury/Illness - Left Knee Hyperextension
-2026-12-06 10:45,12/06/2026,03:30 (ET),PHX@HOU,Houston Rockets,Tari Eason,"Eason, Tari",Questionable,Injury/Illness - Illness
-2026-12-06 10:45,12/06/2026,03:30 (ET),PHX@HOU,Houston Rockets,Julian Phillips,"Phillips, Julian",Out,G League - Two-Way
-2026-12-06 10:45,12/06/2026,05:00 (ET),MIL@UTA,Milwaukee Bucks,Kasparas Jakucionis,"Jakucionis, Kasparas",Probable,Injury/Illness - Left Ankle Tenosynovitis
-2026-12-06 10:45,12/06/2026,05:00 (ET),MIL@UTA,Milwaukee Bucks,Kam Jones,"Jones, Kam",Out,G League - Two-Way
-2026-12-06 10:45,12/06/2026,05:00 (ET),MIL@UTA,Milwaukee Bucks,Bogoljub Markovic,"Markovic, Bogoljub",Out,G League - On Assignment
-2026-12-06 10:45,12/06/2026,05:00 (ET),MIL@UTA,Milwaukee Bucks,Cormac Ryan,"Ryan, Cormac",Out,G League - Two-Way
-2026-12-06 10:45,12/06/2026,05:00 (ET),MIL@UTA,Milwaukee Bucks,Myles Turner,"Turner, Myles",Out,Injury/Illness - Right MCL Sprain
-2026-12-06 10:45,12/06/2026,05:00 (ET),MIL@UTA,Utah Jazz,Jonas Aidoo,"Aidoo, Jonas",Out,G League - Two-Way
-2026-12-06 10:45,12/06/2026,05:00 (ET),MIL@UTA,Utah Jazz,Kobe Bufkin,"Bufkin, Kobe",Out,G League - Two-Way
-2026-12-06 10:45,12/06/2026,05:00 (ET),MIL@UTA,Utah Jazz,Josh Green,"Green, Josh",Out,Injury/Illness - Right Ankle Sprain
-2026-12-06 10:45,12/06/2026,05:00 (ET),MIL@UTA,Utah Jazz,Harrison Ingram,"Ingram, Harrison",Out,G League - Two-Way
-2026-12-06 10:45,12/06/2026,05:00 (ET),MIL@UTA,Utah Jazz,Jaren Jackson Jr.,"Jackson Jr., Jaren",Out,Injury/Illness - Right MCL Tear
-2026-12-06 10:45,12/06/2026,05:00 (ET),MIL@UTA,Utah Jazz,Lauri Markkanen,"Markkanen, Lauri",Out,Injury/Illness - Right Hand Fracture
-2026-12-06 10:45,12/06/2026,05:00 (ET),MIL@UTA,Utah Jazz,Svi Mykhailiuk,"Mykhailiuk, Svi",Out,Injury/Illness - Left Calf Strain
-2026-12-06 10:45,12/06/2026,06:00 (ET),ORL@CLE,Orlando Magic,Paolo Banchero,"Banchero, Paolo",Out,Injury/Illness - Right High Ankle Spain
-2026-12-06 10:45,12/06/2026,06:00 (ET),ORL@CLE,Orlando Magic,Colin Castleton,"Castleton, Colin",Out,G League - Two-Way
-2026-12-06 10:45,12/06/2026,06:00 (ET),ORL@CLE,Orlando Magic,Jonathan Isaac,"Isaac, Jonathan",Out,Injury/Illness - Left Knee Injury Management
-2026-12-06 10:45,12/06/2026,06:00 (ET),ORL@CLE,Orlando Magic,Alex Morales,"Morales, Alex",Out,G League - Two-Way
-2026-12-06 10:45,12/06/2026,06:00 (ET),ORL@CLE,Orlando Magic,Izaiyah Nelson,"Nelson, Izaiyah",Out,Injury/Illness - Left Ankle Injury Recovery
-2026-12-06 10:45,12/06/2026,06:00 (ET),ORL@CLE,Orlando Magic,Noah Penda,"Penda, Noah",Out,Injury/Illness - Right Partially Torn Hamstring
-2026-12-06 10:45,12/06/2026,06:00 (ET),ORL@CLE,Cleveland Cavaliers,Jarrett Allen,"Allen, Jarrett",Questionable,Injury/Illness - Right Oblique Strain
-2026-12-06 10:45,12/06/2026,06:00 (ET),ORL@CLE,Cleveland Cavaliers,Evan Mobley,"Mobley, Evan",Out,Injury/Illness - Left Great Toe Sprain
-2026-12-06 10:45,12/06/2026,06:00 (ET),ORL@CLE,Cleveland Cavaliers,Norchad Omier,"Omier, Norchad",Out,G League - Two-Way
-2026-12-06 10:45,12/06/2026,06:00 (ET),ORL@CLE,Cleveland Cavaliers,Nae'Qwan Tomlin,"Tomlin, Nae'Qwan",Out,Injury/Illness - Low Back Stress Reaction
-2026-12-06 10:45,12/06/2026,06:00 (ET),WAS@NYK,Washington Wizards,Deandre Ayton,"Ayton, Deandre",Questionable,Injury/Illness - Illness
-2026-12-06 10:45,12/06/2026,06:00 (ET),WAS@NYK,Washington Wizards,Reece Beekman,"Beekman, Reece",Out,G League - Two-Way
-2026-12-06 10:45,12/06/2026,06:00 (ET),WAS@NYK,Washington Wizards,Justin Champagnie,"Champagnie, Justin",Out,Injury/Illness - Right Foot Surgery
-2026-12-06 10:45,12/06/2026,06:00 (ET),WAS@NYK,Washington Wizards,Felix Okpara,"Okpara, Felix",Out,G League - Two-Way
-2026-12-06 10:45,12/06/2026,06:00 (ET),WAS@NYK,Washington Wizards,Tristan Vukcevic,"Vukcevic, Tristan",Out,Injury/Illness - Left Hip Impingement
-2026-12-06 10:45,12/06/2026,06:00 (ET),WAS@NYK,Washington Wizards,Jamir Watkins,"Watkins, Jamir",Out,Injury/Illness - Left ACL Repair / Surgery
-2026-12-06 10:45,12/06/2026,06:00 (ET),WAS@NYK,New York Knicks,OG Anunoby,"Anunoby, OG",Questionable,Injury/Illness - Right Hamstring Tightness
-2026-12-06 10:45,12/06/2026,06:00 (ET),WAS@NYK,New York Knicks,Jordan Clarkson,"Clarkson, Jordan",Out,Injury/Illness - Right Plantar Fasciitis
-2026-12-06 10:45,12/06/2026,07:00 (ET),LAC@MIN,LA Clippers,Bradley Beal,"Beal, Bradley",Out,Injury/Illness - Right Knee Injury Management
-2026-12-06 10:45,12/06/2026,07:00 (ET),LAC@MIN,LA Clippers,Cam Christie,"Christie, Cam",Out,G League - Two-Way
-2026-12-06 10:45,12/06/2026,07:00 (ET),LAC@MIN,LA Clippers,Nick Martinelli,"Martinelli, Nick",Out,G League - Two-Way
-2026-12-06 10:45,12/06/2026,07:00 (ET),LAC@MIN,LA Clippers,Jordan Miller,"Miller, Jordan",Out,Injury/Illness - Left Rotator Cuff Surgery
-2026-12-06 10:45,12/06/2026,07:00 (ET),LAC@MIN,LA Clippers,Yanic Konan Niederhauser,"Niederhauser, Yanic Konan",Out,Injury/Illness - Right Toe Injury Management
-2026-12-06 10:45,12/06/2026,07:00 (ET),LAC@MIN,Minnesota Timberwolves,LaMelo Ball,"Ball, LaMelo",Out,Injury/Illness - Left Ankle Sprain
-2026-12-06 10:45,12/06/2026,07:00 (ET),LAC@MIN,Minnesota Timberwolves,Jaylen Clark,"Clark, Jaylen",Out,Injury/Illness - Right Hamstring Strain
-2026-12-06 10:45,12/06/2026,07:00 (ET),LAC@MIN,Minnesota Timberwolves,Donte DiVincenzo,"DiVincenzo, Donte",Out,Injury/Illness - Right Achilles Tendon Repair / Surgery
-2026-12-06 10:45,12/06/2026,07:00 (ET),LAC@MIN,Minnesota Timberwolves,Anthony Edwards,"Edwards, Anthony",Out,Injury/Illness - Right Knee Arthroscopy
-2026-12-06 10:45,12/06/2026,07:00 (ET),LAL@OKC,Los Angeles Lakers,Cameron Carr,"Carr, Cameron",Out,G League - On Assignment
-2026-12-06 10:45,12/06/2026,07:00 (ET),LAL@OKC,Los Angeles Lakers,Quentin Grimes,"Grimes, Quentin",Available,Injury/Illness - Right Finger Splint
-2026-12-06 10:45,12/06/2026,07:00 (ET),LAL@OKC,Los Angeles Lakers,Matisse Thybulle,"Thybulle, Matisse",Available,Injury/Illness - Left Finger Splint
-2026-12-06 10:45,12/06/2026,07:00 (ET),LAL@OKC,Oklahoma City Thunder,Brooks Barnhizer,"Barnhizer, Brooks",Probable,G League - Two-Way
-2026-12-06 10:45,12/06/2026,07:00 (ET),LAL@OKC,Oklahoma City Thunder,Nique Clifford,"Clifford, Nique",Available,G League - On Assignment
-2026-12-06 10:45,12/06/2026,07:00 (ET),LAL@OKC,Oklahoma City Thunder,Josh Dix,"Dix, Josh",Probable,G League - Two-Way
-2026-12-06 10:45,12/06/2026,07:00 (ET),LAL@OKC,Oklahoma City Thunder,Chet Holmgren,"Holmgren, Chet",Out,Injury/Illness - Right Knee/ Injury Recovery
-2026-12-06 10:45,12/06/2026,07:00 (ET),LAL@OKC,Oklahoma City Thunder,Thomas Sorber,"Sorber, Thomas",Out,Injury/Illness - Right Knee Surgery
-2026-12-06 10:45,12/06/2026,07:00 (ET),LAL@OKC,Oklahoma City Thunder,Nikola Topic,"Topic, Nikola",Out,G League - On Assignment
-2026-12-06 10:45,12/06/2026,07:00 (ET),LAL@OKC,Oklahoma City Thunder,Cason Wallace,"Wallace, Cason",Out,Injury/Illness - Left Shoulder Surgery
-2026-12-06 10:45,12/06/2026,07:00 (ET),LAL@OKC,Oklahoma City Thunder,Jalen Williams,"Williams, Jalen",Out,Injury/Illness - Left Ankle Surgery
-2026-12-06 10:45,12/06/2026,07:00 (ET),LAL@OKC,Oklahoma City Thunder,Jaylin Williams,"Williams, Jaylin",Out,Injury/Illness - Low Back Spasms
-2026-12-06 10:45,12/06/2026,09:00 (ET),SAC@DEN,Sacramento Kings,Alex Karaban,"Karaban, Alex",Out,G League - On Assignment
-2026-12-06 10:45,12/06/2026,09:00 (ET),SAC@DEN,Sacramento Kings,Zach LaVine,"LaVine, Zach",Out,Injury/Illness - Right Patellofemoral Pain Syndrome
-2026-12-06 10:45,12/06/2026,09:00 (ET),SAC@DEN,Sacramento Kings,Jonathan Mogbo,"Mogbo, Jonathan",Out,G League - Two-Way
-2026-12-06 10:45,12/06/2026,09:00 (ET),SAC@DEN,Sacramento Kings,Sean Pedulla,"Pedulla, Sean",Out,G League - Two-Way
-2026-12-06 10:45,12/06/2026,09:00 (ET),SAC@DEN,Sacramento Kings,Ben Simmons,"Simmons, Ben",Out,Injury/Illness - Right Achilles Tendon Repair / Surgery
-2026-12-06 10:45,12/06/2026,09:00 (ET),SAC@DEN,Denver Nuggets,DaRon Holmes II,"Holmes II, DaRon",Out,G League - On Assignment
-2026-12-06 10:45,12/06/2026,09:00 (ET),SAC@DEN,Denver Nuggets,Bryce Hopkins,"Hopkins, Bryce",Out,G League - Two-Way
-2026-12-06 10:45,12/06/2026,09:00 (ET),SAC@DEN,Denver Nuggets,Spencer Jones,"Jones, Spencer",Out,Injury/Illness - Left Thumb Sprain
-2026-12-06 10:45,12/06/2026,09:00 (ET),SAC@DEN,Denver Nuggets,Cam Whitmore,"Whitmore, Cam",Out,G League - Two-Way
+2026-12-07 02:30,12/07/2026,07:00 (ET),MIA@IND,Miami Heat,Giannis Antetokounmpo,"Antetokounmpo, Giannis",Questionable,Injury/Illness - Left Toe Soreness
+2026-12-07 02:30,12/07/2026,07:00 (ET),MIA@IND,Miami Heat,Tre Donaldson,"Donaldson, Tre",Out,G League - Two-Way
+2026-12-07 02:30,12/07/2026,07:00 (ET),MIA@IND,Miami Heat,Keshad Johnson,"Johnson, Keshad",Out,G League - Two-Way
+2026-12-07 02:30,12/07/2026,07:00 (ET),MIA@IND,Miami Heat,Pelle Larsson,"Larsson, Pelle",Questionable,Injury/Illness - Right Ankle Sprain
+2026-12-07 02:30,12/07/2026,07:00 (ET),MIA@IND,Indiana Pacers,Johnny Furphy,"Furphy, Johnny",Out,Return to Competition Reconditioning
+2026-12-07 02:30,12/07/2026,07:00 (ET),MIA@IND,Indiana Pacers,Quenton Jackson,"Jackson, Quenton",Out,Injury/Illness - Left 5th Metatarsal Fracture (Jones Fracture)
+2026-12-07 02:30,12/07/2026,07:00 (ET),MIA@IND,Indiana Pacers,Ben Sheppard,"Sheppard, Ben",Out,Injury/Illness - Left Meniscus Surgery
+2026-12-07 02:30,12/07/2026,07:30 (ET),CHA@TOR,Charlotte Hornets,Michael Ajayi,"Ajayi, Michael",Out,G League - Two-Way
+2026-12-07 02:30,12/07/2026,07:30 (ET),CHA@TOR,Charlotte Hornets,Kylan Boswell,"Boswell, Kylan",Out,G League - Two-Way
+2026-12-07 02:30,12/07/2026,07:30 (ET),CHA@TOR,Charlotte Hornets,PJ Hall,"Hall, PJ",Out,G League - Two-Way
+2026-12-07 02:30,12/07/2026,07:30 (ET),CHA@TOR,Charlotte Hornets,Kon Knueppel,"Knueppel, Kon",Out,Injury/Illness - Left Hamstring Strain
+2026-12-07 02:30,12/07/2026,07:30 (ET),CHA@TOR,Charlotte Hornets,Liam McNeeley,"McNeeley, Liam",Out,G League - On Assignment
+2026-12-07 02:30,12/07/2026,07:30 (ET),CHA@TOR,Charlotte Hornets,Hannes Steinbach,"Steinbach, Hannes",Out,G League - On Assignment
+2026-12-07 02:30,12/07/2026,07:30 (ET),CHA@TOR,Charlotte Hornets,Coby White,"White, Coby",Questionable,Injury/Illness - Low Back Soreness
+2026-12-07 02:30,12/07/2026,07:30 (ET),CHA@TOR,Toronto Raptors,RJ Barrett,"Barrett, RJ",Questionable,Return to Competition Reconditioning
+2026-12-07 02:30,12/07/2026,07:30 (ET),CHA@TOR,Toronto Raptors,Trayce Jackson-Davis,"Jackson-Davis, Trayce",Out,Injury/Illness - Left Ankle Sprain
+2026-12-07 02:30,12/07/2026,07:30 (ET),CHA@TOR,Toronto Raptors,Kawhi Leonard,"Leonard, Kawhi",Out,Injury/Illness - Left Knee Injury Management
+2026-12-07 02:30,12/07/2026,08:00 (ET),BKN@CHI,Brooklyn Nets,Egor Demin,"Demin, Egor",Probable,Injury/Illness - Back Stiffness
+2026-12-07 02:30,12/07/2026,08:00 (ET),BKN@CHI,Brooklyn Nets,Joshua Jefferson,"Jefferson, Joshua",Out,G League - On Assignment
+2026-12-07 02:30,12/07/2026,08:00 (ET),BKN@CHI,Brooklyn Nets,Chaney Johnson,"Johnson, Chaney",Out,G League - Two-Way
+2026-12-07 02:30,12/07/2026,08:00 (ET),BKN@CHI,Brooklyn Nets,Drake Powell,"Powell, Drake",Out,G League - On Assignment
+2026-12-07 02:30,12/07/2026,08:00 (ET),BKN@CHI,Brooklyn Nets,Ben Saraf,"Saraf, Ben",Out,G League - On Assignment
+2026-12-07 02:30,12/07/2026,08:00 (ET),BKN@CHI,Brooklyn Nets,Nolan Traore,"Traore, Nolan",Out,Injury/Illness - Right Hamstring Strain
+2026-12-07 02:30,12/07/2026,08:00 (ET),BKN@CHI,Brooklyn Nets,Moritz Wagner,"Wagner, Moritz",Out,Injury/Illness - Left Knee Injury Management
+2026-12-07 02:30,12/07/2026,08:00 (ET),BKN@CHI,Chicago Bulls,Tobe Awaka,"Awaka, Tobe",Out,G League - Two-Way
+2026-12-07 02:30,12/07/2026,08:00 (ET),BKN@CHI,Chicago Bulls,Norman Powell,"Powell, Norman",Doubtful,Injury/Illness - Right Hamstring Strain
+2026-12-07 02:30,12/07/2026,08:00 (ET),BKN@CHI,Chicago Bulls,Jaylin Sellers,"Sellers, Jaylin",Out,G League - Two-Way
+2026-12-07 02:30,12/07/2026,08:00 (ET),BKN@CHI,Chicago Bulls,Caleb Wilson,"Wilson, Caleb",Out,Injury/Illness - Right Metacarpal Fracture
+2026-12-07 02:30,12/07/2026,08:00 (ET),GSW@NOP,Golden State Warriors,Jimmy Butler III,"Butler III, Jimmy",Out,Injury/Illness - Right ACL Repair / Surgery
+2026-12-07 02:30,12/07/2026,08:00 (ET),GSW@NOP,Golden State Warriors,Stephen Curry,"Curry, Stephen",Questionable,Injury/Illness - Right Oblique Tear
+2026-12-07 02:30,12/07/2026,08:00 (ET),GSW@NOP,Golden State Warriors,Moses Moody,"Moody, Moses",Out,Injury/Illness - Left Patellar Tendon Repair / Surgery
+2026-12-07 02:30,12/07/2026,08:00 (ET),GSW@NOP,Golden State Warriors,Gary Payton II,"Payton II, Gary",Out,Injury/Illness - Left Knee Effusion / Swelling
+2026-12-07 02:30,12/07/2026,08:00 (ET),GSW@NOP,Golden State Warriors,Kristaps Porzingis,"Porzingis, Kristaps",Out,Not With Team
+2026-12-07 02:30,12/07/2026,08:00 (ET),GSW@NOP,New Orleans Pelicans,Malik Dia,"Dia, Malik",Out,G League - Two-Way
+2026-12-07 02:30,12/07/2026,08:00 (ET),GSW@NOP,New Orleans Pelicans,AJ Johnson,"Johnson, AJ",Out,G League - On Assignment
+2026-12-07 02:30,12/07/2026,08:00 (ET),GSW@NOP,New Orleans Pelicans,Bennedict Mathurin,"Mathurin, Bennedict",Questionable,Injury/Illness - Left Plantar Fasciitis
+2026-12-07 02:30,12/07/2026,08:00 (ET),GSW@NOP,New Orleans Pelicans,Karlo Matkovic,"Matkovic, Karlo",Probable,Injury/Illness - Left Achilles Soreness
+2026-12-07 02:30,12/07/2026,08:00 (ET),GSW@NOP,New Orleans Pelicans,Jaron Pierre Jr.,"Pierre Jr., Jaron",Out,G League - Two-Way
+2026-12-07 02:30,12/07/2026,08:00 (ET),GSW@NOP,New Orleans Pelicans,Julian Reese,"Reese, Julian",Out,G League - Two-Way
