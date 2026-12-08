@@ -2,8 +2,10 @@ name: Daily NBA report
 
 on:
   schedule:
-    - cron: "30 5 * * *"
-    - cron: "30 6 * * *"
+    - cron: "17 4 * * *"    # 06:17 Athens
+    - cron: "43 5 * * *"    # 07:43 Athens
+    - cron: "11 6 * * *"    # 08:11 Athens
+    - cron: "43 6 * * *"    # 08:43 Athens
   workflow_dispatch:
 
 permissions:
