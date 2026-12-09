@@ -1,12 +1,26 @@
 report_time_et,game_date,game_time,matchup,team,player,player_raw,status,reason
-2026-12-09 15:30,12/10/2026,07:00 (ET),CHI@ORL,Chicago Bulls,Tobe Awaka,"Awaka, Tobe",Out,G League - Two-Way
-2026-12-09 15:30,12/10/2026,07:00 (ET),CHI@ORL,Chicago Bulls,Josh Giddey,"Giddey, Josh",Probable,Injury/Illness - Right Hamstring Tightness / Soreness
-2026-12-09 15:30,12/10/2026,07:00 (ET),CHI@ORL,Chicago Bulls,Jaylin Sellers,"Sellers, Jaylin",Out,G League - Two-Way
-2026-12-09 15:30,12/10/2026,07:00 (ET),CHI@ORL,Chicago Bulls,Dailyn Swain,"Swain, Dailyn",Out,G League - On Assignment
-2026-12-09 15:30,12/10/2026,07:00 (ET),CHI@ORL,Chicago Bulls,Caleb Wilson,"Wilson, Caleb",Out,Injury/Illness - Right Metacarpal Fracture
-2026-12-09 15:30,12/10/2026,07:00 (ET),CHI@ORL,Orlando Magic,Paolo Banchero,"Banchero, Paolo",Out,Injury/Illness - Right High Ankle Sprain
-2026-12-09 15:30,12/10/2026,07:00 (ET),CHI@ORL,Orlando Magic,Goga Bitadze,"Bitadze, Goga",Available,Injury/Illness - Face mask
-2026-12-09 15:30,12/10/2026,07:00 (ET),CHI@ORL,Orlando Magic,Colin Castleton,"Castleton, Colin",Out,G League - Two-Way
-2026-12-09 15:30,12/10/2026,07:00 (ET),CHI@ORL,Orlando Magic,Jonathan Isaac,"Isaac, Jonathan",Out,Injury/Illness - Left Knee Injury Management
-2026-12-09 15:30,12/10/2026,07:00 (ET),CHI@ORL,Orlando Magic,Izaiyah Nelson,"Nelson, Izaiyah",Out,Injury/Illness - Left Ankle injury recovery
-2026-12-09 15:30,12/10/2026,07:00 (ET),CHI@ORL,Orlando Magic,Noah Penda,"Penda, Noah",Out,Injury/Illness - Right Partially torn hamstring
+2026-12-09 16:30,12/10/2026,07:00 (ET),CHI@ORL,Chicago Bulls,Tobe Awaka,"Awaka, Tobe",Out,G League - Two-Way
+2026-12-09 16:30,12/10/2026,07:00 (ET),CHI@ORL,Chicago Bulls,Josh Giddey,"Giddey, Josh",Probable,Injury/Illness - Right Hamstring Tightness / Soreness
+2026-12-09 16:30,12/10/2026,07:00 (ET),CHI@ORL,Chicago Bulls,Jaylin Sellers,"Sellers, Jaylin",Out,G League - Two-Way
+2026-12-09 16:30,12/10/2026,07:00 (ET),CHI@ORL,Chicago Bulls,Dailyn Swain,"Swain, Dailyn",Out,G League - On Assignment
+2026-12-09 16:30,12/10/2026,07:00 (ET),CHI@ORL,Chicago Bulls,Caleb Wilson,"Wilson, Caleb",Out,Injury/Illness - Right Metacarpal Fracture
+2026-12-09 16:30,12/10/2026,07:00 (ET),CHI@ORL,Orlando Magic,Paolo Banchero,"Banchero, Paolo",Out,Injury/Illness - Right High Ankle Sprain
+2026-12-09 16:30,12/10/2026,07:00 (ET),CHI@ORL,Orlando Magic,Goga Bitadze,"Bitadze, Goga",Available,Injury/Illness - Face mask
+2026-12-09 16:30,12/10/2026,07:00 (ET),CHI@ORL,Orlando Magic,Colin Castleton,"Castleton, Colin",Out,G League - Two-Way
+2026-12-09 16:30,12/10/2026,07:00 (ET),CHI@ORL,Orlando Magic,Jonathan Isaac,"Isaac, Jonathan",Out,Injury/Illness - Left Knee Injury Management
+2026-12-09 16:30,12/10/2026,07:00 (ET),CHI@ORL,Orlando Magic,Izaiyah Nelson,"Nelson, Izaiyah",Out,Injury/Illness - Left Ankle injury recovery
+2026-12-09 16:30,12/10/2026,07:00 (ET),CHI@ORL,Orlando Magic,Noah Penda,"Penda, Noah",Out,Injury/Illness - Right Partially torn hamstring
+2026-12-09 16:30,12/10/2026,07:30 (ET),CLE@MIA,Miami Heat,Giannis Antetokounmpo,"Antetokounmpo, Giannis",Questionable,Injury/Illness - Left Toe Soreness
+2026-12-09 16:30,12/10/2026,07:30 (ET),CLE@MIA,Miami Heat,Tre Donaldson,"Donaldson, Tre",Out,G League - Two-Way
+2026-12-09 16:30,12/10/2026,07:30 (ET),CLE@MIA,Miami Heat,Vladislav Goldin,"Goldin, Vladislav",Out,G League - Two-Way
+2026-12-09 16:30,12/10/2026,07:30 (ET),CLE@MIA,Miami Heat,Klay Thompson,"Thompson, Klay",Questionable,Injury/Illness - Left Ankle Sprain
+2026-12-09 16:30,12/10/2026,07:30 (ET),NOP@BKN,Brooklyn Nets,Joshua Jefferson,"Jefferson, Joshua",Out,G League - On Assignment
+2026-12-09 16:30,12/10/2026,07:30 (ET),NOP@BKN,Brooklyn Nets,Chaney Johnson,"Johnson, Chaney",Out,G League - Two-Way
+2026-12-09 16:30,12/10/2026,07:30 (ET),NOP@BKN,Brooklyn Nets,Drake Powell,"Powell, Drake",Out,G League - On Assignment
+2026-12-09 16:30,12/10/2026,07:30 (ET),NOP@BKN,Brooklyn Nets,Ben Saraf,"Saraf, Ben",Out,G League - On Assignment
+2026-12-09 16:30,12/10/2026,07:30 (ET),NOP@BKN,Brooklyn Nets,Nolan Traore,"Traore, Nolan",Out,Injury/Illness - Right Hamstring Strain
+2026-12-09 16:30,12/10/2026,07:30 (ET),NOP@BKN,Brooklyn Nets,Moritz Wagner,"Wagner, Moritz",Out,Injury/Illness - Left Knee Injury Management
+2026-12-09 16:30,12/10/2026,10:00 (ET),DEN@GSW,Golden State Warriors,Jimmy Butler III,"Butler III, Jimmy",Out,Injury/Illness - Right ACL Repair / Surgery
+2026-12-09 16:30,12/10/2026,10:00 (ET),DEN@GSW,Golden State Warriors,Moses Moody,"Moody, Moses",Out,Injury/Illness - Left Patellar Tendon Repair / Surgery
+2026-12-09 16:30,12/10/2026,10:00 (ET),DEN@GSW,Golden State Warriors,Gary Payton II,"Payton II, Gary",Questionable,Injury/Illness - Left Knee Effusion / Swelling
+2026-12-09 16:30,12/10/2026,10:00 (ET),DEN@GSW,Golden State Warriors,Kristaps Porzingis,"Porzingis, Kristaps",Out,Not With Team
