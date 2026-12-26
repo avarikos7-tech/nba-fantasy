@@ -1,0 +1,136 @@
+date,player,team,played,reason,min,pts,reb,ast,stl,blk,3pm,to,fgm,fga,ftm,fta
+2026-12-25,Jayson Tatum,BOS,True,,30.0,30,4,9,4,2,5,3,12,22,1,2
+2026-12-25,Neemias Queta,BOS,True,,28.0,15,9,3,0,3,1,3,6,7,2,2
+2026-12-25,Payton Pritchard,BOS,True,,27.0,19,2,6,0,0,3,3,8,11,0,0
+2026-12-25,Paul George,BOS,True,,25.0,6,3,2,1,0,2,2,2,10,0,0
+2026-12-25,Derrick White,BOS,True,,23.0,20,6,2,0,1,2,0,8,12,2,3
+2026-12-25,Jordan Walsh,BOS,True,,19.0,10,7,1,1,1,2,0,3,7,2,4
+2026-12-25,Baylor Scheierman,BOS,True,,16.0,13,4,1,0,0,3,0,4,8,2,2
+2026-12-25,Sam Hauser,BOS,True,,15.0,3,1,0,0,0,1,1,1,2,0,0
+2026-12-25,Mitchell Robinson,BOS,True,,14.0,0,6,1,1,0,0,0,0,2,0,0
+2026-12-25,Hugo Gonzalez,BOS,True,,12.0,3,0,0,0,1,1,0,1,3,0,0
+2026-12-25,Dillon Mitchell,BOS,True,,7.0,0,3,0,2,0,0,0,0,0,0,0
+2026-12-25,Luka Garza,BOS,True,,7.0,10,5,1,0,0,1,0,4,5,1,2
+2026-12-25,Mike Conley,BOS,True,,7.0,0,1,2,0,0,0,0,0,1,0,0
+2026-12-25,Ron Harper Jr.,BOS,True,,7.0,0,1,1,0,0,0,0,0,2,0,0
+2026-12-25,Chris Cenac Jr.,BOS,True,,5.0,2,2,0,0,0,0,0,0,2,2,2
+2026-12-25,Jamal Murray,DEN,True,,37.0,27,3,7,2,1,5,1,9,24,4,5
+2026-12-25,Nikola Jokic,DEN,True,,36.0,22,14,14,3,1,0,5,8,13,6,9
+2026-12-25,Derrick Jones Jr.,DEN,True,,33.0,10,8,0,3,2,1,1,3,11,3,5
+2026-12-25,Cameron Johnson,DEN,True,,32.0,15,5,2,2,1,1,1,6,11,2,2
+2026-12-25,Christian Braun,DEN,True,,30.0,13,3,0,1,0,1,2,6,10,0,0
+2026-12-25,Kris Dunn,DEN,True,,26.0,0,1,3,4,0,0,1,0,2,0,0
+2026-12-25,Julian Strawther,DEN,True,,25.0,19,3,2,1,0,2,2,7,13,3,3
+2026-12-25,Marvin Bagley III,DEN,True,,12.0,6,3,1,0,1,0,0,3,4,0,0
+2026-12-25,Bryce Hopkins,DEN,True,,9.0,4,5,0,0,0,0,1,2,2,0,0
+2026-12-25,Alpha Diallo,DEN,False,COACH'S DECISION,0.0,0,0,0,0,0,0,0,0,0,0,0
+2026-12-25,DaRon Holmes II,DEN,False,COACH'S DECISION,0.0,0,0,0,0,0,0,0,0,0,0,0
+2026-12-25,Cam Whitmore,DEN,False,COACH'S DECISION,0.0,0,0,0,0,0,0,0,0,0,0,0
+2026-12-25,Tyus Jones,DEN,False,COACH'S DECISION,0.0,0,0,0,0,0,0,0,0,0,0,0
+2026-12-25,Ryan Nembhard,DEN,False,COACH'S DECISION,0.0,0,0,0,0,0,0,0,0,0,0,0
+2026-12-25,Yaxel Lendeborg,GS,True,,36.0,15,7,8,1,0,1,2,6,11,2,4
+2026-12-25,Brandin Podziemski,GS,True,,34.0,16,5,3,2,0,3,0,5,11,3,4
+2026-12-25,Gui Santos,GS,True,,30.0,17,6,3,0,0,1,0,7,12,2,4
+2026-12-25,Stephen Curry,GS,True,,30.0,23,3,2,0,1,4,6,6,13,7,7
+2026-12-25,Al Horford,GS,True,,24.0,12,7,2,1,0,2,1,5,9,0,0
+2026-12-25,Draymond Green,GS,True,,20.0,3,2,2,0,1,0,4,1,6,1,1
+2026-12-25,Brandon Williams,GS,True,,20.0,9,4,3,1,0,0,0,3,8,3,4
+2026-12-25,Gary Payton II,GS,True,,14.0,4,5,1,2,0,0,2,2,6,0,0
+2026-12-25,Will Richard,GS,True,,14.0,0,2,2,1,1,0,0,0,2,0,0
+2026-12-25,Georges Niang,GS,True,,12.0,7,0,2,0,0,1,2,3,7,0,0
+2026-12-25,Charles Bassey,GS,True,,5.0,2,2,0,0,0,0,1,1,2,0,0
+2026-12-25,Malevy Leons,GS,False,COACH'S DECISION,0.0,0,0,0,0,0,0,0,0,0,0,0
+2026-12-25,De'Anthony Melton,GS,False,COACH'S DECISION,0.0,0,0,0,0,0,0,0,0,0,0,0
+2026-12-25,LJ Cryer,GS,False,COACH'S DECISION,0.0,0,0,0,0,0,0,0,0,0,0,0
+2026-12-25,Austin Reaves,LAL,True,,34.0,25,7,6,0,0,1,6,7,18,10,12
+2026-12-25,Quentin Grimes,LAL,True,,32.0,18,2,5,0,0,3,3,6,13,3,6
+2026-12-25,Jake LaRavia,LAL,True,,28.0,5,5,1,2,0,1,2,1,7,2,2
+2026-12-25,Walker Kessler,LAL,True,,28.0,7,15,1,0,4,0,2,3,6,1,3
+2026-12-25,Matisse Thybulle,LAL,True,,27.0,13,2,0,2,1,3,1,5,8,0,0
+2026-12-25,Collin Sexton,LAL,True,,20.0,14,4,5,1,0,2,2,5,11,2,3
+2026-12-25,Ziaire Williams,LAL,True,,19.0,4,2,0,0,0,0,0,2,8,0,0
+2026-12-25,Jarred Vanderbilt,LAL,True,,14.0,2,6,0,1,0,0,0,1,3,0,0
+2026-12-25,Sandro Mamukelashvili,LAL,True,,13.0,7,1,0,0,0,1,1,3,4,0,0
+2026-12-25,Adou Thiero,LAL,True,,9.0,0,1,0,1,2,0,1,0,2,0,2
+2026-12-25,Bronny James,LAL,True,,6.0,7,1,0,0,0,1,0,3,3,0,0
+2026-12-25,Jaden Hardy,LAL,True,,6.0,0,0,1,0,0,0,0,0,1,0,0
+2026-12-25,Cameron Carr,LAL,True,,5.0,2,1,1,0,0,0,0,0,3,2,2
+2026-12-25,Kevon Looney,LAL,False,COACH'S DECISION,0.0,0,0,0,0,0,0,0,0,0,0,0
+2026-12-25,Giannis Antetokounmpo,MIA,True,,28.0,21,7,1,0,1,2,1,7,15,5,6
+2026-12-25,Andrew Wiggins,MIA,True,,27.0,9,3,0,1,0,1,1,4,6,0,2
+2026-12-25,Dru Smith,MIA,True,,24.0,7,4,4,2,1,1,3,1,5,4,4
+2026-12-25,Bam Adebayo,MIA,True,,22.0,10,7,2,1,0,0,4,3,10,4,6
+2026-12-25,Davion Mitchell,MIA,True,,20.0,4,3,2,0,0,1,1,1,5,1,2
+2026-12-25,Bobby Portis,MIA,True,,20.0,8,2,2,1,0,2,0,3,10,0,0
+2026-12-25,Klay Thompson,MIA,True,,19.0,2,2,2,1,0,0,3,1,7,0,0
+2026-12-25,Pelle Larsson,MIA,True,,18.0,4,1,0,1,1,0,0,2,5,0,0
+2026-12-25,Nikola Jovic,MIA,True,,18.0,5,0,2,0,0,1,1,1,3,2,2
+2026-12-25,Ryan Conwell,MIA,True,,18.0,3,2,4,1,0,1,2,1,7,0,0
+2026-12-25,Tim Hardaway Jr.,MIA,True,,10.0,6,0,0,0,0,2,0,2,5,0,0
+2026-12-25,Myron Gardner,MIA,True,,8.0,6,1,0,0,0,2,2,2,3,0,0
+2026-12-25,Simone Fontecchio,MIA,True,,4.0,0,1,0,0,0,0,0,0,1,0,0
+2026-12-25,Nick Richards,MIA,True,,4.0,0,1,0,0,0,0,1,0,0,0,0
+2026-12-25,Vladislav Goldin,MIA,False,COACH'S DECISION,0.0,0,0,0,0,0,0,0,0,0,0,0
+2026-12-25,Jaden McDaniels,MIN,True,,36.0,22,5,3,1,0,2,1,10,19,0,0
+2026-12-25,Ayo Dosunmu,MIN,True,,35.0,18,7,4,0,2,3,4,7,13,1,2
+2026-12-25,LaMelo Ball,MIN,True,,35.0,21,6,4,2,0,3,3,7,19,4,4
+2026-12-25,Rudy Gobert,MIN,True,,33.0,10,13,5,0,0,0,6,3,7,4,6
+2026-12-25,Trey Lyles,MIN,True,,27.0,9,6,3,0,1,1,1,3,7,2,2
+2026-12-25,Donte DiVincenzo,MIN,True,,24.0,13,0,3,1,1,4,1,4,10,1,2
+2026-12-25,Zyon Pullin,MIN,True,,24.0,9,1,1,0,0,1,1,3,6,2,2
+2026-12-25,Jaylen Clark,MIN,True,,16.0,3,2,2,1,0,1,0,1,6,0,0
+2026-12-25,Johni Broome,MIN,True,,10.0,2,4,2,0,2,0,1,1,1,0,0
+2026-12-25,Jonathan Kuminga,MIN,False,RIGHT FOOT,0.0,0,0,0,0,0,0,0,0,0,0,0
+2026-12-25,Cody Williams,MIN,False,COACH'S DECISION,0.0,0,0,0,0,0,0,0,0,0,0,0
+2026-12-25,Isaiah Evans,MIN,False,COACH'S DECISION,0.0,0,0,0,0,0,0,0,0,0,0,0
+2026-12-25,Mikal Bridges,NY,True,,38.0,0,6,5,1,2,0,3,0,9,0,0
+2026-12-25,Jalen Brunson,NY,True,,38.0,32,7,5,0,0,1,3,10,23,11,13
+2026-12-25,OG Anunoby,NY,True,,36.0,8,6,3,1,1,0,2,4,12,0,0
+2026-12-25,Karl-Anthony Towns,NY,True,,35.0,15,11,2,2,0,1,1,7,12,0,0
+2026-12-25,Josh Hart,NY,True,,33.0,17,10,3,1,0,3,3,6,11,2,4
+2026-12-25,Jose Alvarado,NY,True,,24.0,9,3,1,3,0,1,0,4,9,0,0
+2026-12-25,Jordan Clarkson,NY,True,,15.0,4,2,0,0,0,0,1,2,4,0,0
+2026-12-25,Pacome Dadiet,NY,True,,10.0,4,1,0,0,0,0,0,2,3,0,0
+2026-12-25,James Wiseman,NY,True,,10.0,2,2,0,0,0,0,0,1,2,0,0
+2026-12-25,Tyler Kolek,NY,True,,2.0,0,1,1,0,0,0,1,0,0,0,0
+2026-12-25,Dalton Knecht,NY,False,COACH'S DECISION,0.0,0,0,0,0,0,0,0,0,0,0,0
+2026-12-25,Andre Drummond,NY,False,COACH'S DECISION,0.0,0,0,0,0,0,0,0,0,0,0,0
+2026-12-25,Jaden Akins,NY,False,COACH'S DECISION,0.0,0,0,0,0,0,0,0,0,0,0,0
+2026-12-25,Shai Gilgeous-Alexander,OKC,True,,38.0,38,4,7,3,3,2,5,15,23,6,6
+2026-12-25,Jared McCain,OKC,True,,34.0,31,5,1,1,0,5,1,11,20,4,4
+2026-12-25,Isaiah Hartenstein,OKC,True,,32.0,8,9,2,3,1,2,1,3,8,0,0
+2026-12-25,Alex Caruso,OKC,True,,30.0,7,2,5,0,0,0,3,2,8,3,3
+2026-12-25,Kenrich Williams,OKC,True,,28.0,2,6,3,1,0,0,1,1,6,0,0
+2026-12-25,Aday Mara,OKC,True,,25.0,13,10,0,1,1,0,1,5,8,3,4
+2026-12-25,Bennett Stirtz,OKC,True,,18.0,2,1,2,0,0,0,1,1,7,0,0
+2026-12-25,Micah Peavy,OKC,True,,16.0,7,2,1,1,0,2,0,2,3,1,2
+2026-12-25,Nikola Topic,OKC,True,,12.0,6,2,4,2,0,0,1,2,4,2,2
+2026-12-25,Nique Clifford,OKC,True,,7.0,0,1,1,0,0,0,0,0,2,0,0
+2026-12-25,Brooks Barnhizer,OKC,False,COACH'S DECISION,0.0,0,0,0,0,0,0,0,0,0,0,0
+2026-12-25,Josh Dix,OKC,False,COACH'S DECISION,0.0,0,0,0,0,0,0,0,0,0,0,0
+2026-12-25,Tyrese Maxey,PHI,True,,37.0,29,4,4,1,2,2,1,11,23,5,6
+2026-12-25,LeBron James,PHI,True,,32.0,24,12,6,1,0,2,3,8,14,6,7
+2026-12-25,VJ Edgecombe,PHI,True,,31.0,21,6,4,2,1,1,0,8,12,4,5
+2026-12-25,Jaylen Brown,PHI,True,,26.0,12,3,3,1,0,0,2,4,11,4,5
+2026-12-25,Dominick Barlow,PHI,True,,23.0,10,4,0,1,1,0,1,4,7,2,2
+2026-12-25,Dean Wade,PHI,True,,22.0,5,4,3,0,1,1,1,2,3,0,0
+2026-12-25,Anfernee Simons,PHI,True,,18.0,9,1,4,0,0,3,0,3,5,0,0
+2026-12-25,Adem Bona,PHI,True,,17.0,4,2,1,3,0,0,1,2,4,0,1
+2026-12-25,Kentavious Caldwell-Pope,PHI,True,,17.0,6,3,0,1,0,2,1,2,6,0,0
+2026-12-25,Jabari Walker,PHI,True,,5.0,0,3,1,0,0,0,0,0,1,0,0
+2026-12-25,Justin Edwards,PHI,True,,4.0,0,1,0,0,0,0,2,0,1,0,0
+2026-12-25,Tacko Fall,PHI,True,,4.0,6,3,0,0,0,0,0,2,2,2,2
+2026-12-25,Labaron Philon Jr.,PHI,True,,4.0,0,0,1,0,0,0,0,0,2,0,0
+2026-12-25,Devin Vassell,SA,True,,37.0,15,7,1,1,0,3,0,5,16,2,2
+2026-12-25,Julian Champagnie,SA,True,,35.0,7,5,2,1,1,2,2,2,5,1,2
+2026-12-25,Victor Wembanyama,SA,True,,35.0,41,13,0,2,2,2,4,10,24,19,22
+2026-12-25,Stephon Castle,SA,True,,35.0,4,3,7,2,1,1,5,1,8,1,2
+2026-12-25,Dylan Harper,SA,True,,35.0,4,3,9,0,0,0,3,2,13,0,2
+2026-12-25,Tobias Harris,SA,True,,22.0,8,8,1,1,2,1,0,3,5,1,1
+2026-12-25,Carter Bryant,SA,True,,16.0,5,4,0,0,0,1,0,2,7,0,0
+2026-12-25,Luke Kornet,SA,True,,13.0,4,3,0,1,0,0,0,2,2,0,0
+2026-12-25,Ja'Kobi Gillespie,SA,True,,11.0,5,0,0,0,0,1,0,1,3,2,2
+2026-12-25,Harrison Barnes,SA,False,COACH'S DECISION,0.0,0,0,0,0,0,0,0,0,0,0,0
+2026-12-25,David Jones Garcia,SA,False,COACH'S DECISION,0.0,0,0,0,0,0,0,0,0,0,0,0
+2026-12-25,Tarris Reed Jr.,SA,False,COACH'S DECISION,0.0,0,0,0,0,0,0,0,0,0,0,0
+2026-12-25,Jordan McLaughlin,SA,False,COACH'S DECISION,0.0,0,0,0,0,0,0,0,0,0,0,0
