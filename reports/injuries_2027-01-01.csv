@@ -1,0 +1,42 @@
+report_time_et,game_date,game_time,matchup,team,player,player_raw,status,reason
+2027-01-01 07:45,01/01/2027,05:00 (ET),SAS@WAS,Washington Wizards,Justin Champagnie,"Champagnie, Justin",Out,Injury/Illness - Right Foot Surgery
+2027-01-01 07:45,01/01/2027,05:00 (ET),SAS@WAS,Washington Wizards,Anthony Davis,"Davis, Anthony",Out,Not With Team
+2027-01-01 07:45,01/01/2027,05:00 (ET),SAS@WAS,Washington Wizards,Kyshawn George,"George, Kyshawn",Out,Injury/Illness - Right Groin Strain
+2027-01-01 07:45,01/01/2027,05:00 (ET),SAS@WAS,Washington Wizards,Will Riley,"Riley, Will",Questionable,Injury/Illness - Migraine
+2027-01-01 07:45,01/01/2027,05:00 (ET),SAS@WAS,Washington Wizards,Alex Sarr,"Sarr, Alex",Questionable,Injury/Illness - Right Thumb Sprain
+2027-01-01 07:45,01/01/2027,05:00 (ET),SAS@WAS,Washington Wizards,Tristan Vukcevic,"Vukcevic, Tristan",Out,Injury/Illness - Left Hip Impingement
+2027-01-01 07:45,01/01/2027,05:00 (ET),SAS@WAS,Washington Wizards,Jamir Watkins,"Watkins, Jamir",Out,Injury/Illness - Left ACL Repair / Surgery
+2027-01-01 07:45,01/01/2027,07:30 (ET),LAC@TOR,Toronto Raptors,Scottie Barnes,"Barnes, Scottie",Out,Injury/Illness - Right Knee Strain
+2027-01-01 07:45,01/01/2027,07:30 (ET),LAC@TOR,Toronto Raptors,Trayce Jackson-Davis,"Jackson-Davis, Trayce",Out,Injury/Illness - Left Ankle Sprain
+2027-01-01 07:45,01/01/2027,07:30 (ET),LAC@TOR,Toronto Raptors,Kawhi Leonard,"Leonard, Kawhi",Out,Injury/Illness - Left Knee Surgery
+2027-01-01 07:45,01/01/2027,07:30 (ET),LAC@TOR,Toronto Raptors,Jakob Poeltl,"Poeltl, Jakob",Questionable,Injury/Illness - Right Rib Contusion
+2027-01-01 07:45,01/01/2027,07:30 (ET),LAC@TOR,Toronto Raptors,Immanuel Quickley,"Quickley, Immanuel",Questionable,Injury/Illness - Right Finger Sprain
+2027-01-01 07:45,01/01/2027,07:30 (ET),ORL@DET,Detroit Pistons,John Collins,"Collins, John",Out,Injury/Illness - Left Ankle Sprain
+2027-01-01 07:45,01/01/2027,07:30 (ET),ORL@DET,Detroit Pistons,Cade Cunningham,"Cunningham, Cade",Out,Injury/Illness - Right Knee Tendinopathy
+2027-01-01 07:45,01/01/2027,07:30 (ET),ORL@DET,Detroit Pistons,Elijah Harkless,"Harkless, Elijah",Questionable,G League - Two-Way
+2027-01-01 07:45,01/01/2027,07:30 (ET),ORL@DET,Detroit Pistons,Ugonna Onyenso,"Onyenso, Ugonna",Out,G League - Two-Way
+2027-01-01 07:45,01/01/2027,07:30 (ET),ORL@DET,Detroit Pistons,Taurean Prince,"Prince, Taurean",Out,Injury/Illness - Right Knee Arthroscopy
+2027-01-01 07:45,01/01/2027,08:00 (ET),PHI@MIL,Philadelphia 76ers,Kentavious Caldwell-Pope,"Caldwell-Pope, Kentavious",Questionable,Injury/Illness - Left Toe Sprain
+2027-01-01 07:45,01/01/2027,08:00 (ET),PHI@MIL,Philadelphia 76ers,VJ Edgecombe,"Edgecombe, VJ",Questionable,Injury/Illness - Lumbar Spine Contusion
+2027-01-01 07:45,01/01/2027,08:00 (ET),PHI@MIL,Philadelphia 76ers,Ariel Hukporti,"Hukporti, Ariel",Out,Injury/Illness - Right Achilles Tendon Rupture / Tear
+2027-01-01 07:45,01/01/2027,08:30 (ET),DAL@HOU,Dallas Mavericks,Cooper Flagg,"Flagg, Cooper",Doubtful,Injury/Illness - Right Arm Contusion
+2027-01-01 07:45,01/01/2027,08:30 (ET),DAL@HOU,Dallas Mavericks,Daniel Gafford,"Gafford, Daniel",Doubtful,Injury/Illness - Left Knee Sprain
+2027-01-01 07:45,01/01/2027,08:30 (ET),DAL@HOU,Dallas Mavericks,Jett Howard,"Howard, Jett",Out,Injury/Illness - Right Knee Sprain
+2027-01-01 07:45,01/01/2027,08:30 (ET),DAL@HOU,Dallas Mavericks,Kyrie Irving,"Irving, Kyrie",Out,Injury/Illness - Left Knee Injury Management
+2027-01-01 07:45,01/01/2027,08:30 (ET),DAL@HOU,Dallas Mavericks,Tobi Lawal,"Lawal, Tobi",Out,Injury/Illness - Right Ankle Impingement
+2027-01-01 07:45,01/01/2027,08:30 (ET),DAL@HOU,Dallas Mavericks,Dereck Lively II,"Lively II, Dereck",Out,Injury/Illness - Right Foot Surgery
+2027-01-01 07:45,01/01/2027,08:30 (ET),DAL@HOU,Dallas Mavericks,Caleb Martin,"Martin, Caleb",Doubtful,Injury/Illness - Left Ankle Contusion
+2027-01-01 07:45,01/01/2027,08:30 (ET),DAL@HOU,Dallas Mavericks,P.J. Washington,"Washington, P.J.",Out,Injury/Illness - Left Fourth Finger Sprain
+2027-01-01 07:45,01/01/2027,08:30 (ET),DAL@HOU,Houston Rockets,Tari Eason,"Eason, Tari",Questionable,Injury/Illness - Left IT Band Strain
+2027-01-01 07:45,01/01/2027,08:30 (ET),DAL@HOU,Houston Rockets,Julian Phillips,"Phillips, Julian",Out,G League - Two-Way
+2027-01-01 07:45,01/01/2027,09:30 (ET),BOS@UTA,Boston Celtics,Devin Carter,"Carter, Devin",Doubtful,Injury/Illness - Right Wrist Sprain
+2027-01-01 07:45,01/01/2027,09:30 (ET),BOS@UTA,Boston Celtics,Mitchell Robinson,"Robinson, Mitchell",Questionable,Rest
+2027-01-01 07:45,01/01/2027,09:30 (ET),BOS@UTA,Boston Celtics,Jayson Tatum,"Tatum, Jayson",Questionable,Rest
+2027-01-01 07:45,01/01/2027,09:30 (ET),BOS@UTA,Utah Jazz,Jonas Aidoo,"Aidoo, Jonas",Questionable,G League - Two-Way
+2027-01-01 07:45,01/01/2027,09:30 (ET),BOS@UTA,Utah Jazz,Ace Bailey,"Bailey, Ace",Out,Injury/Illness - Right Hip Soreness / Tightness
+2027-01-01 07:45,01/01/2027,09:30 (ET),BOS@UTA,Utah Jazz,Josh Green,"Green, Josh",Out,Injury/Illness - Right Ankle Sprain
+2027-01-01 07:45,01/01/2027,09:30 (ET),BOS@UTA,Utah Jazz,Jaxson Hayes,"Hayes, Jaxson",Out,Injury/Illness - Left Knee Tendinitis
+2027-01-01 07:45,01/01/2027,09:30 (ET),BOS@UTA,Utah Jazz,Chucky Hepburn,"Hepburn, Chucky",Questionable,G League - Two-Way
+2027-01-01 07:45,01/01/2027,09:30 (ET),BOS@UTA,Utah Jazz,Harrison Ingram,"Ingram, Harrison",Questionable,G League - Two-Way
+2027-01-01 07:45,01/01/2027,09:30 (ET),BOS@UTA,Utah Jazz,Jusuf Nurkic,"Nurkic, Jusuf",Out,Injury/Illness - Right Foot / Heel Injury Management
+2027-01-01 07:45,01/01/2027,09:30 (ET),BOS@UTA,Utah Jazz,Darryn Peterson,"Peterson, Darryn",Out,Injury/Illness - Right Adductor Strain
